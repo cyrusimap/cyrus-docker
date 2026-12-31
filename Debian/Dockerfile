@@ -110,6 +110,7 @@ apt-get -y install --no-install-recommends \
     libpath-tiny-perl \
     libpam0g-dev \
     libplack-perl \
+    libproc-fastspawn-perl \
     libsasl2-dev \
     libsasl2-modules \
     libsnmp-dev \
